@@ -1,4 +1,4 @@
-name = "quiet-lake-4821"
+name = "calm-river-7392"
 main = "src/worker-vless.js"
 compatibility_date = "2024-04-15"
 workers_dev = true
