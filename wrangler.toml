@@ -1,5 +1,5 @@
 name = "quiet-lake-4821" # todo
-#name = "cf-worker-connect-test" # todo
+## d
 #main = "test/worker/cf-cdn-cgi-trace2.js"
 
 #main = "test/worker/worker-connect-test.js"
